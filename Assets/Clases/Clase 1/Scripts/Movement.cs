@@ -3,6 +3,8 @@ using UnityEngine;
 public class Movement : MonoBehaviour
 {
     [Header ("Movimiento")]
+    // Suggestion: 'Speed' arranca en mayuscula, pero los demas campos privados del archivo usan camelCase (moveUp, rotateLeft, changeColor).
+    // Renombralo a 'speed' para que el criterio sea uno solo en todo el script.
     [SerializeField] private float Speed = 5.0f;
     [SerializeField] private KeyCode moveUp = KeyCode.W;
     [SerializeField] private KeyCode moveDown = KeyCode.S;
@@ -14,6 +16,8 @@ public class Movement : MonoBehaviour
     [SerializeField] private KeyCode rotateRight = KeyCode.E;
 
     [Header("Color")]
+    // Suggestion: 'rotateSpeed' quedo abajo del [Header("Color")] pero es un valor de rotacion.
+    // Movelo arriba, junto a rotateLeft y rotateRight, para que el inspector agrupe lo que corresponde.
     [SerializeField] private float rotateSpeed = 10.0f;
     [SerializeField] private KeyCode changeColor = KeyCode.R;
 
